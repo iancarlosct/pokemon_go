@@ -20,6 +20,10 @@ Jogo Pokémon desenvolvido para o navegador com JavaScript puro (ES6+), HTML5 e 
 
 ## Como jogar
 
+Você pode acessar pela web, https://icctmon.vercel.app/.
+
+Outra opção:
+
 1. Abra `src/index.html` no navegador
 2. Digite seu nome de treinador e escolha seu Pokémon inicial (Charmander, Bulbasaur ou Squirtle)
 3. Explore o mapa com **WASD** ou as **setas do teclado**
